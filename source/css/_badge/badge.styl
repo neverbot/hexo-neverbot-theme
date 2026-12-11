@@ -1,6 +1,8 @@
-.badge 
+.badge
   border-radius 8px
   background-color orange
+  color #1a1a1a
+  box-shadow inset 0 0 0 1px rgba(0, 0, 0, 0.15)
   padding 3px 10px
   font-family system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color emoji
   font-weight 500
@@ -8,10 +10,18 @@
   font-size 0.8em
   box-decoration-break clone
 
+.badge:has(a)
+  transition filter 0.15s ease-out
+
+  &:hover
+    filter brightness(0.92)
+
 .badge a
+  color inherit
   text-transform initial
   background none
   text-decoration underline
 
   &:hover
+    color inherit
     text-decoration none
